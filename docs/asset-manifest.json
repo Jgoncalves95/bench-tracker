@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bench-tracker/static/css/main.27bf11d9.css",
+    "main.js": "/bench-tracker/static/js/main.894f0541.js",
+    "static/js/453.93fcaa67.chunk.js": "/bench-tracker/static/js/453.93fcaa67.chunk.js",
+    "index.html": "/bench-tracker/index.html",
+    "main.27bf11d9.css.map": "/bench-tracker/static/css/main.27bf11d9.css.map",
+    "main.894f0541.js.map": "/bench-tracker/static/js/main.894f0541.js.map",
+    "453.93fcaa67.chunk.js.map": "/bench-tracker/static/js/453.93fcaa67.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27bf11d9.css",
+    "static/js/main.894f0541.js"
+  ]
+}
